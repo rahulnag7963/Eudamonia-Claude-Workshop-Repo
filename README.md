@@ -1,1 +1,15 @@
 # Eudamonia-Claude-Workshop-Repo
+
+This is a hand on workshop that introduces Claude Code, Anthropic's terminal-based coding agent, to people who currently know Claude only as a chat window.
+
+The session starts with what actually changes when Claude moves out of the browser and into your terminal. Instead of copying and pasting snippets, Claude reads and edits your real project files, runs commands, and can plan and execute an entire feature on its own. From there it's practical. Attendees install VS Code and Claude Code, sign in, and get it running on their own machine.
+
+The middle of the session covers the concepts that separate frustrating results from good ones: models, context, skills, modes, and token management. That's followed by a walkthrough of my personal workflow, which is to brainstorm the plan on the strongest model, then switch to a cheaper one to execute it.
+
+Everyone leaves having built a working web app, plus a map of what to explore next: MCP connections, verification loops, memory files, and creating custom skills.
+
+Link to download VSCode: https://code.visualstudio.com/download?_exp_download=fb315fc982
+
+
+For further research / understanding of concepts explained in workshop.
+[Ai_Concepts_explained.pdf](https://github.com/user-attachments/files/31357492/Ai_Concepts_explained.pdf)
