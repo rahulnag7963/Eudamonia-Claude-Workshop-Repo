@@ -10,6 +10,7 @@ Everyone leaves having built a working web app, plus a map of what to explore ne
 
 Link to download VSCode: https://code.visualstudio.com/download?_exp_download=fb315fc982
 
+Link to open source ui designs: https://www.uidesigndaily.com/
 
 For further research / understanding of concepts explained in workshop.
 [Ai_Concepts_explained.pdf](https://github.com/user-attachments/files/31357492/Ai_Concepts_explained.pdf)
