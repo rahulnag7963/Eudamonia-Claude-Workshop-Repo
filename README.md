@@ -10,6 +10,8 @@ Everyone leaves having built a working web app, plus a map of what to explore ne
 
 Link to download VSCode: https://code.visualstudio.com/download?_exp_download=fb315fc982
 
+Link to node: https://nodejs.org/en/download
+
 Link to superpowers: https://github.com/obra/superpowers
 
 Link to open source ui designs: https://www.uidesigndaily.com/
