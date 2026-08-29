@@ -14,6 +14,8 @@ Link to node: https://nodejs.org/en/download
 
 Link to superpowers: https://github.com/obra/superpowers
 
+Link to skills: https://www.skills.sh/
+
 Link to open source ui designs: https://www.uidesigndaily.com/
 
 For further research / understanding of concepts explained in workshop.
