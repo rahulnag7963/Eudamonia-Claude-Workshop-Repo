@@ -8,13 +8,37 @@ The middle of the session covers the concepts that separate frustrating results 
 
 Everyone leaves having built a working web app, plus a map of what to explore next: MCP connections, verification loops, memory files, and creating custom skills.
 
+Links to projects:
+signing pdfs: https://signpdfs.netlify.app/
+adventure game: https://adventureinthewoods.netlify.app/
+
+
 Link to download VSCode: https://code.visualstudio.com/download?_exp_download=fb315fc982
 
 Link to node: https://nodejs.org/en/download
 
+Commands to install Claude Code:
+Mac/Linux: curl -fsSL https://claude.ai/install.sh | bash
+Powershell (Windows): irm https://claude.ai/install.ps1 | iex
+Command Line (Windows): curl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del install.cmd
+
+Commands to install Open Code: 
+Max/Linux: curl -fsSL https://opencode.ai/install | bash
+Powershell (Windows): npm install -g opencode-ai
+
 Link to superpowers: https://github.com/obra/superpowers
 
 Link to skills: https://www.skills.sh/
+
+Commands:
+/Model
+
+Command to run dangeorusly skip mode:
+claude --dangerously-skip-permissions
+
+Skill commands: 
+/superpowers:brainstorming
+/superpowers:executing-plans
 
 Link to open source ui designs: https://www.uidesigndaily.com/
 
