@@ -9,8 +9,8 @@ The middle of the session covers the concepts that separate frustrating results 
 Everyone leaves having built a working web app, plus a map of what to explore next: MCP connections, verification loops, memory files, and creating custom skills.
 
 Links to projects:
-signing pdfs: https://signpdfs.netlify.app/
-adventure game: https://adventureinthewoods.netlify.app/
+- signing pdfs: https://signpdfs.netlify.app/
+- adventure game: https://adventureinthewoods.netlify.app/
 
 
 Link to download VSCode: https://code.visualstudio.com/download?_exp_download=fb315fc982
