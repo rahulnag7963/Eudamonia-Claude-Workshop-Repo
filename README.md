@@ -18,13 +18,13 @@ Link to download VSCode: https://code.visualstudio.com/download?_exp_download=fb
 Link to node: https://nodejs.org/en/download
 
 Commands to install Claude Code:
-Mac/Linux: curl -fsSL https://claude.ai/install.sh | bash
-Powershell (Windows): irm https://claude.ai/install.ps1 | iex
-Command Line (Windows): curl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del install.cmd
+- Mac/Linux: curl -fsSL https://claude.ai/install.sh | bash
+- Powershell (Windows): irm https://claude.ai/install.ps1 | iex
+- Command Line (Windows): curl -fsSL https://claude.ai/install.cmd -o install.cmd && install.cmd && del install.cmd
 
 Commands to install Open Code: 
-Max/Linux: curl -fsSL https://opencode.ai/install | bash
-Powershell (Windows): npm install -g opencode-ai
+- Max/Linux: curl -fsSL https://opencode.ai/install | bash
+- Powershell (Windows): npm install -g opencode-ai
 
 Link to superpowers: https://github.com/obra/superpowers
 
