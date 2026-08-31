@@ -42,5 +42,7 @@ Skill commands:
 
 Link to open source ui designs: https://www.uidesigndaily.com/
 
+Link to slideshow: https://docs.google.com/presentation/d/11csDt4VyWiTTNwTtI4C9I96NuK9RHejV5hH0sVtpDpg/edit?usp=sharing
+
 For further research / understanding of concepts explained in workshop.
 [Ai_Concepts_explained.pdf](https://github.com/user-attachments/files/31357492/Ai_Concepts_explained.pdf)
